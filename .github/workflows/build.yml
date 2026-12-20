@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,8 +26,20 @@ jobs:
       - name: Build jar
         run: gradle build --no-daemon
 
-      - name: Upload jar
+      - name: Upload jar as artifact
         uses: actions/upload-artifact@v4
         with:
           name: meramera-jar
           path: build/libs/*.jar
+
+      # Готовий jar з'являється у розділі Releases (тег "latest"), його можна качати напряму
+      - name: Publish release with the jar
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest build/libs/*.jar \
+            --title "Mera Mera no Mi (latest build)" \
+            --notes "Готовий мод для Minecraft 1.20.1 + Forge 47.x. Кинь jar у папку mods." \
+            --target "${{ github.sha }}"
