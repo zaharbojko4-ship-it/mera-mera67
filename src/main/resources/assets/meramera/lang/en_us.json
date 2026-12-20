@@ -1,0 +1,27 @@
+{
+  "item.meramera.mera_mera_no_mi": "Mera Mera no Mi",
+  "item.meramera.mera_mera_no_mi.tooltip.1": "Devil Fruit — Logia type",
+  "item.meramera.mera_mera_no_mi.tooltip.2": "Eat it to gain the fire power of Portgas D. Ace.",
+  "item.meramera.mera_mera_no_mi.tooltip.3": "The sea will reject you from now on...",
+  "itemGroup.meramera": "Mera Mera no Mi",
+
+  "key.categories.meramera": "Mera Mera no Mi",
+  "key.meramera.hiken": "Hiken (Fire Fist)",
+  "key.meramera.higan": "Higan (Fire Bullets)",
+  "key.meramera.enjomo": "Enjomo (Fire Ring)",
+  "key.meramera.kagerou": "Kagerou (Fire Dash)",
+
+  "ability.meramera.hiken": "Hiken",
+  "ability.meramera.higan": "Higan",
+  "ability.meramera.enjomo": "Enjomo",
+  "ability.meramera.kagerou": "Kagerou",
+
+  "message.meramera.eaten": "Disgusting! But you feel the flames burning inside you. You gained the power of the Mera Mera no Mi!",
+  "message.meramera.already": "Your body already holds the power of a Devil Fruit.",
+  "message.meramera.no_power": "You have no Devil Fruit power.",
+  "message.meramera.in_water": "You can't use your power in water!",
+  "message.meramera.cooldown": "%1$s: cooldown %2$s s",
+
+  "command.meramera.granted": "Granted the Mera Mera no Mi power to %s player(s)",
+  "command.meramera.revoked": "Removed the Mera Mera no Mi power from %s player(s)"
+}

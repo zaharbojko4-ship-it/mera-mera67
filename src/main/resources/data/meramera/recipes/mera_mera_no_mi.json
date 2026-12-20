@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MBM",
+    "BAB",
+    "MBM"
+  ],
+  "key": {
+    "M": { "item": "minecraft:magma_block" },
+    "B": { "item": "minecraft:blaze_rod" },
+    "A": { "item": "minecraft:golden_apple" }
+  },
+  "result": {
+    "item": "meramera:mera_mera_no_mi"
+  }
+}

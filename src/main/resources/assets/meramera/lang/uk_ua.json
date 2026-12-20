@@ -1,0 +1,27 @@
+{
+  "item.meramera.mera_mera_no_mi": "Мера Мера но Мі",
+  "item.meramera.mera_mera_no_mi.tooltip.1": "Дияволський фрукт — тип «Логія»",
+  "item.meramera.mera_mera_no_mi.tooltip.2": "З'їж, щоб отримати вогняну силу Портґаса Д. Ейса.",
+  "item.meramera.mera_mera_no_mi.tooltip.3": "Море більше не прийме тебе...",
+  "itemGroup.meramera": "Мера Мера но Мі",
+
+  "key.categories.meramera": "Мера Мера но Мі",
+  "key.meramera.hiken": "Хікен (Вогняний кулак)",
+  "key.meramera.higan": "Хіґан (Вогняні кулі)",
+  "key.meramera.enjomo": "Енджомо (Вогняне кільце)",
+  "key.meramera.kagerou": "Кагеро (Вогняний ривок)",
+
+  "ability.meramera.hiken": "Хікен",
+  "ability.meramera.higan": "Хіґан",
+  "ability.meramera.enjomo": "Енджомо",
+  "ability.meramera.kagerou": "Кагеро",
+
+  "message.meramera.eaten": "Яка гидота! Але ти відчуваєш, як усередині палає вогонь. Ти здобув силу Мера Мера но Мі!",
+  "message.meramera.already": "У твоєму тілі вже є сила Дияволського фрукта.",
+  "message.meramera.no_power": "У тебе немає сили Дияволського фрукта.",
+  "message.meramera.in_water": "У воді ти не можеш користуватися силою!",
+  "message.meramera.cooldown": "%1$s: перезарядка %2$s с",
+
+  "command.meramera.granted": "Силу Мера Мера но Мі видано гравцям: %s",
+  "command.meramera.revoked": "Силу Мера Мера но Мі забрано у гравців: %s"
+}
